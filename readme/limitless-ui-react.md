@@ -6,6 +6,11 @@ parent:
   uri: discovery-sdks
 ---
 
+<!-- 
+NOTE FOR EDITORS: THIS PAGE IS SYNCED VIA GIT. DO NOT EDIT DIRECTLY IN THE CMS.
+GITHUB LINK: https://github.com/bloomreach/limitless-ui-react/blob/main/readme/limitless-ui-react.md
+-->
+
 ## Introduction
 
 Bloomreach Limitless UI is a React library for integrating {user.br} {user.search}'s search and merchandising capabilities into your application. It provides a set of customizable React components and hooks that work seamlessly with the [Bloomreach Discovery Web SDK](https://github.com/bloomreach/discovery-web-sdk).
