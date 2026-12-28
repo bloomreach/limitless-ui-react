@@ -19,7 +19,7 @@
 
 ## Quick start
 
-1. Branch of `main`
+1. Branch off `main`
 2. Make your changes, using conventional commits messages
 3. Create a MR and assign one of the maintainers as reviewer
 4. Make sure all checks are green & resolve all discussions
@@ -93,7 +93,7 @@ configuration.
 
 ### Test tooling
 
-[Vitest](https://vitest.dev/), its like Jest but integrates with Vite seamlessly. A performant unit
+[Vitest](https://vitest.dev/), it's like Jest but integrates with Vite seamlessly. A performant unit
 / integration test runner which also supports snapshot testing (although we probably do not need
 that at the moment).
 
@@ -130,6 +130,6 @@ There are currently Github Action pipelines for:
 ## Documentation
 
 We will setup an integration with Readme through Github Actions to push pages to the
-[Bloomreach Documentation website](https://documenation.bloomreach.com). This way this repository
+[Bloomreach Documentation website](https://documentation.bloomreach.com). This way this repository
 will remain the single source of truth of documentation spread out through npmjs, github and the
-Bloomreach Documenation website.
+Bloomreach Documentation website.

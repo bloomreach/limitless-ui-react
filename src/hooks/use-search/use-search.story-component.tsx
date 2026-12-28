@@ -1,6 +1,6 @@
 /**
  * This component is used only in the Storybook, since Storybook stories work with a React component
- * to render the arguments and for all it's types to work
+ * to render the arguments and for all its types to work
  */
 import {
   Configuration,

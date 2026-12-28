@@ -28,7 +28,7 @@ export type SearchBoxProps = PropsWithChildren &
     configuration: Configuration;
 
     /**
-     * The options specific to a Bloormeach search API e.g. `q` and `fl`
+     * The options specific to a Bloomreach search API e.g. `q` and `fl`
      */
     searchOptions:
       | ProductSearchOptions
@@ -47,7 +47,7 @@ export type SearchBoxProps = PropsWithChildren &
     autoQuery?: boolean;
 
     /**
-     * The number of miliseconds the auto-search should be debounced
+     * The number of milliseconds the auto-search should be debounced
      */
     debounceDelay?: number;
 
@@ -78,7 +78,7 @@ export type SearchBoxProps = PropsWithChildren &
 export type SearchType = 'product' | 'category' | 'content' | 'bestseller';
 
 /**
- * Elements that can recieve additional classNames
+ * Elements that can receive additional classNames
  */
 export type SearchBoxClassElement =
   | 'form'
@@ -123,12 +123,12 @@ export type SearchBoxResetProps = PropsWithChildren & {
  */
 export type SuggestionsProps = {
   /**
-   * The number of miliseconds the auto-search should be debounced
+   * The number of milliseconds the auto-search should be debounced
    */
   debounceDelay?: number;
 
   /**
-   * The options specific to a Bloormeach suggestions request
+   * The options specific to a Bloomreach suggestions request
    */
   suggestOptions: AutosuggestOptions;
 
@@ -164,7 +164,7 @@ export type SuggestionsProps = {
 };
 
 /**
- * Elements that can recieve additional classNames
+ * Elements that can receive additional classNames
  */
 export type SuggestionsClassElement =
   | 'root'

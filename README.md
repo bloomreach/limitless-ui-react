@@ -78,7 +78,7 @@ See our [Contribution Guide](./CONTRIBUTING.md).
 
 ## Changes
 
-See our [Changelog](./CHANGELOG.md) for a the series of releases and their changes.
+See our [Changelog](./CHANGELOG.md) for the series of releases and their changes.
 
 ## Related resources
 
